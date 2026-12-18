@@ -75,6 +75,12 @@ The repository is organized into different folders by **domain/technology** for 
 
 ---
 
+## 🧠 Core Knowledge Base: Prompt Engineering & AI Tools (Marketing, Media & Comms)
+- [Lộ trình & Tổng quan (README)](ai-prompt-tools-core-knowledge/README.md)
+- [Bộ Sổ tay Mẫu Prompt & Công thức Copy-Paste](ai-prompt-tools-core-knowledge/07-marketing-media-prompt-toolkit.md)
+
+---
+
 ## ⚡ How to Use This Repository  
 
 1. **Browse the folders** by category.  
